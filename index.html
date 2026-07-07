@@ -1097,19 +1097,17 @@ Visit My LinkedIn
 
 <br>
 
-<form id="contactForm">
+<form id="contactForm" action="https://formspree.io/f/xqevopoo" method="POST">
 
-<input type="text" placeholder="Your Name" required>
+    <input type="text" name="name" placeholder="Your Name" required>
 
-<input type="email" placeholder="Your Email" required>
+    <input type="email" name="email" placeholder="Your Email" required>
 
-<textarea placeholder="Write your message here..." required></textarea>
+    <textarea name="message" placeholder="Write your message here..." required></textarea>
 
-<button type="submit" class="btn">
-
-Send Message
-
-</button>
+    <button type="submit" class="btn">
+        Send Message
+    </button>
 
 </form>
 
